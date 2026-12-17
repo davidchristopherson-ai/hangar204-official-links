@@ -1,0 +1,2220 @@
+{
+ "schema": "hangar204-official-links/v1",
+ "generatedAt": "2026-12-17T20:54:46Z",
+ "startedAt": "2026-12-17T20:52:39Z",
+ "source": "Official terminal pages linked from Hangar 204 terminal cards (amcUrl, webUrl). Only links actually read from those pages.",
+ "terminalListFrom": "live /terminals",
+ "counts": {
+  "terminals": 62,
+  "pagesFetched": 48,
+  "pagesOk": 48,
+  "pagesFailed": 0,
+  "terminalsReadOk": 48,
+  "terminalsReadFailed": 0,
+  "terminalsNoOfficialPage": 14,
+  "terminalsWithAnyScheduleLink": 37,
+  "links72h": 36,
+  "linksRollcall": 33,
+  "links30d": 17,
+  "scheduleLinksTotal": 86
+ },
+ "terminals": {
+  "al_udeid": {
+   "code": "XJD",
+   "name": "Al Udeid AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CENTCOM-Terminals/379-EAPS-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CENTCOM-Terminals/379-EAPS-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:39Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Central%20Command%20Terminals/8%20EAMS%20Terminal/AFPIMS%20CURRENT%20-%2072%20hours.pdf?ver=Xd4NNUq3K-9RanJCS6TXUQ%3d%3d",
+     "label": null,
+     "fileName": "AFPIMS CURRENT - 72 hours.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Central%20Command%20Terminals/8%20EAMS%20Terminal/AMC%20GRAM%202024_Apr2024.pdf?ver=gJhVduMxsL8h0iKjBAW_Wg%3d%3d",
+     "label": "AMC GRAM"
+    },
+    {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Central%20Command%20Terminals/379%20EAPS%20Pax%20Term/BASE%20ACCESS%20SLIDES%20-%2072%20HOUR.pdf?ver=oHlIhHtrQ2av9lfahq7Qfw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Central%20Command%20Terminals/379%20EAPS%20Pax%20Term/BASE%20ACCESS%20SLIDES%20-%2030%20DAY%20ROTATOR.pdf?ver=WdGgDnDegRFnl5HAPUqADA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Central%20Command%20Terminals/8%20EAMS%20Terminal/AFPIMS%20CURRENT%20-%2072%20hours.pdf?ver=Xd4NNUq3K-9RanJCS6TXUQ%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "kuwait": {
+   "code": "KWI",
+   "name": "Ali Al Salem AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CENTCOM-Terminals/AMC-Kuwait-Cargo-City-Gateway/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CENTCOM-Terminals/AMC-Kuwait-Cargo-City-Gateway/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:42Z",
+   "links": {},
+   "pdfLinksOnPage": [
+    {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Central%20Command%20Terminals/5%20EAMS%20Terminal/KUWAIT%20NOVEMBER%202026.pdf?ver=D-qlHlCFzUVhT3102V8B6A%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "andersen": {
+   "code": "UAM",
+   "name": "Andersen AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Andersen-AFB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Andersen-AFB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:44Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/72%20hr%20AFPIMS%20SLIDES%20DAILY%20UPDATE.pdf?ver=hWnRpLpMia78qRXZZAWGEw%3d%3d",
+     "label": null,
+     "fileName": "72 hr AFPIMS SLIDES DAILY UPDATE.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/24%20Hour%20Roll%20Call%20DAILY%20UPDATE%20-%20Copy.pdf?ver=F_XmwKvWWzXQAWMDr52GhA%3d%3d",
+     "label": null,
+     "fileName": "24 Hour Roll Call DAILY UPDATE - Copy.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/PE%20SOES%2015-16%20DECEMBER.pdf?ver=bCpaCt_3k2YMxHbzsFkyLg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/72%20hr%20AFPIMS%20SLIDES%20DAILY%20UPDATE.pdf?ver=hWnRpLpMia78qRXZZAWGEw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/24%20Hour%20Roll%20Call%20DAILY%20UPDATE%20-%20Copy.pdf?ver=F_XmwKvWWzXQAWMDr52GhA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/Andersen%20Passenger%20Terminal%20INFO%20(1).pdf?ver=A-2xyxuBfh3_okPAramUbQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/Documents/ANDERSEN%20AFB%20DAF%2076%20AMC%20Gram%2011%20June%202026%20fixed.pdf?ver=c0DMVaZFBNjhL9fyOFrfcQ%3d%3d",
+     "label": "AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/Documents/EML%20Form%20505%20-FILLABLE.pdf?ver=txP_Fk2b-cy-i7FDBMyWsg%3d%3d",
+     "label": "EML Template"
+    },
+    {
+     "href": "https://doag.guam.gov/wp-doag-content/uploads/2026/09/Pet-Import-Brochure.pdf",
+     "label": "https://doag.guam.gov/wp-doag-content/uploads/2026/09/Pet-Import-Brochure.pdf"
+    },
+    {
+     "href": "https://doag.guam.gov/wp-doag-content/uploads/2026/09/Application-for-Animal-Entry-Permit-July-2022-version-FILLABLE-2026.pdf",
+     "label": "https://doag.guam.gov/wp-doag-content/uploads/2026/09/Application-for-Animal-Entry-Permit-July-2022&hellip;"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/Documents/26-001P%20CY%202026%20Head%20Tax%20Message.pdf?ver=mIExiJcIaIQMOJenIZYQKw%3d%3d",
+     "label": "here"
+    }
+   ]
+  },
+  "aviano": {
+   "code": "AVB",
+   "name": "Aviano AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Aviano-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Aviano-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:47Z",
+   "links": {
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Aviano%20AB%20Passenger%20Terminal/(1)%2024-HR%20Space%20A%20Roll%20Call%20Report%2014%20Dec%202026.pdf?ver=Q9uwyorwlls-cp-grKCDjg%3d%3d",
+     "label": null,
+     "fileName": "(1) 24-HR Space A Roll Call Report 14 Dec 2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/451513p.PDF?ver=-R6kbj044kllkAFOJAK2kw%3d%3d",
+     "label": "4515.13"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/AMC%20Tvl%20Pg%20Docs/Memos/22-A4T02%20OUSD%20(AS)%20Lifts%20All%20Restrictions%20on%20Space-A%20Travel%20Associated%20with%20COVID%2019.pdf?ver=Veu1GfbGHKf7ofBxy3q_TQ%3d%3d",
+     "label": "memorandum"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Aviano%20AB%20Passenger%20Terminal/(1)%2024-HR%20Space%20A%20Roll%20Call%20Report%2014%20Dec%202026.pdf?ver=Q9uwyorwlls-cp-grKCDjg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Aviano%20AB%20Passenger%20Terminal/Social%20Media%20Advice%20To%20Passengers.pdf?ver=EGWctq9hoXPK5yxD4f8TsA%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "bwi": {
+   "code": "BWI",
+   "name": "Baltimore-Washington (BWI)",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Baltimore-Washington-International-Airport-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Baltimore-Washington-International-Airport-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:49Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI_72HR_17-19DEC26.pdf?ver=LmUSiMUDX_lSQ3L-mkHb7w%3d%3d",
+     "label": null,
+     "fileName": "BWI_72HR_17-19DEC26.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI_ROLLCALL_10-16DEC26%20(2).pdf?ver=e6RAX_PPePEg0c7k7d24BQ%3d%3d",
+     "label": null,
+     "fileName": "BWI_ROLLCALL_10-16DEC26 (2).pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI_30DAY_DEC26.pdf?ver=3FpQGnXKEp2s63jfrAU1Lg%3d%3d",
+     "label": null,
+     "fileName": "BWI_30DAY_DEC26.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI_72HR_17-19DEC26.pdf?ver=LmUSiMUDX_lSQ3L-mkHb7w%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI_ROLLCALL_10-16DEC26%20(2).pdf?ver=e6RAX_PPePEg0c7k7d24BQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI_30DAY_DEC26.pdf?ver=3FpQGnXKEp2s63jfrAU1Lg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI%20AMC%20GRAM.pdf?ver=j08jOaUshb6KJu7lBTT7GA%3d%3d",
+     "label": "BWI AMC GRAM"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/DAF%20FORM%201004.pdf?ver=zLmxoEEdSxLUVGc3v9ajzA%3d%3d",
+     "label": "AMC Form 1004"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/NATO%20TRAVEL%20ORDER.pdf?ver=FhJedXuXdfeBrAQjm6ELtw%3d%3d",
+     "label": "Sample NATO Travel Orders"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/NATO%20TRAVEL%20ORDER%20_%20GREENLAND.pdf?ver=Q2aut65z_P5efLvw14AL4w%3d%3d",
+     "label": "Sample NATO Travel Orders"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/TOTE.pdf?ver=Ku5DrLrNy6oJuLzgoWwhoQ%3d%3d",
+     "label": "example of tote"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Pet%20travel/AMC%20Pet%20Travel%20Pamphlet%2005%20May%202026.pdf?ver=rQCtAX6B9nagIuAb-pMRDA%3d%3d",
+     "label": "PET TRAVEL PAMPHLET"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/CAT%20V%20Unaccompanied%20Command%20Sponsored%20Dependent%20Sapce-A%20letter.pdf?ver=oWUdLOnPquI-s-OL647bug%3d%3d",
+     "label": "Command Sponsored letter (sample)"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/CAT%20V%20Unaccomapanied%20Non%20Command%20Sponsored%20Dependent%20Space-A%20letter.pdf?ver=2CHWFZYiZOx602ilxmV41w%3d%3d",
+     "label": "Non-Command Sponsored letter (sample)"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/Deployment%20Verification%2030%20Day%20Dependent%20and%20365%20Deployed%20letter.pdf?ver=T_hSSAS7fTdpqLR3nTOFpw%3d%3d",
+     "label": "Deployment Verification Letter (sample)"
+    }
+   ]
+  },
+  "bangor": {
+   "code": "BGR",
+   "name": "Bangor ANGB",
+   "pageUrl": "https://www.101arw.ang.af.mil/About/Fact-Sheets/Display/Article/453566/24-hour-space-available-recording/",
+   "readUrls": [
+    "https://www.101arw.ang.af.mil/About/Fact-Sheets/Display/Article/453566/24-hour-space-available-recording/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:52Z",
+   "links": {},
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.101arw.ang.af.mil/Portals/1/documents/24%20Hour%20Space%20Available%20Recording%20Bangor%20Maine%20(002).pdf?ver=_MYEO2KjF5QV_M45aX8G9Q%3d%3d",
+     "label": "Space A Information"
+    }
+   ]
+  },
+  "kwajalein": {
+   "code": "KWA",
+   "name": "Bucholz AAF / Kwajalein",
+   "pageUrl": null,
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "dover": {
+   "code": "DOV",
+   "name": "Dover AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Dover-AFB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Dover-AFB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:54Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/72%20Hour%20Flight%20Schedule.pdf?ver=9dxf0MTkH8mU9ztPPegK1w%3d%3d",
+     "label": null,
+     "fileName": "72 Hour Flight Schedule.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/Utilization%20Slide.pdf?ver=qRAcnPUhv4aR1GolUDO0Yg%3d%3d",
+     "label": null,
+     "fileName": "Utilization Slide.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/Dover%20AMC%20Gram%203%20Sep%2026%20(Signed).pdf?ver=Femxrm4128W3beYPpJnopw%3d%3d",
+     "label": "AMC Gram Passenger Travel Information"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/72%20Hour%20Flight%20Schedule.pdf?ver=9dxf0MTkH8mU9ztPPegK1w%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/Utilization%20Slide.pdf?ver=qRAcnPUhv4aR1GolUDO0Yg%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "dyess": {
+   "code": "DYS",
+   "name": "Dyess AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [
+    "https://www.dyess.af.mil/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:52:57Z",
+   "links": {},
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/2025%20Dyess%20AFB%20Drinking%20Water%20Consumer%20Confidence%20Report.pdf",
+     "label": "2025 Drinking Water Consumer Confidence Report"
+    },
+    {
+     "href": "http://www.dyess.af.mil/Portals/145/Docs/Environment/IR-187%20Draft%20EA.pdf",
+     "label": "Environmental Assessments"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Urban%20Wildlife%20Interactions%20Flyer.pdf",
+     "label": "Urban Wildlife Interactions Flyer"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/dyess_final_jlus_report_2018_01_31.pdf",
+     "label": "Joint Land Use Study"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Western%20Diamondback%20Rattlesnake%20FACT%20SHEET.pdf",
+     "label": "Western Diamondback Rattlesnake Fact Sheets"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/MFR_TCEQ%20NOV%20Delayed%20Reporting%20of%20DLQOR%20(21%20Oct%2021).pdf",
+     "label": "Notice of Violation Public Notification"
+    },
+    {
+     "href": "http://www.dyess.af.mil/Portals/145/Public%20Notice%20Package.pdf?ver=xPhPKYchOWBQfdCTqyCLBQ%3d%3d",
+     "label": "Public Notice for Municipal Separate Storm Sewer System"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/2025%20MS4%20Annual%20Report%20-%20March%202026.pdf",
+     "label": "2025 Annual MS4 Report"
+    },
+    {
+     "href": "http://www.dyess.af.mil/Portals/145/Tab%202.%20Community%20Interest%20Assessment%20Template_Final%20Jan%202023.pdf?ver=XDXxqrcBYxnLdhF2r7Xx2w%3d%3d",
+     "label": "RAB Community Involvement Assessment"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/B-47%20Crash%20Site.pdf",
+     "label": "B-47 Crash Site Soil Report"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/PFAS_PFOA%20MFR.pdf",
+     "label": "PFOS/PFOA Water Sampling MFR"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Slow%20Route%20Final%20EA%20(April%202024).pdf?ver=-vuM8oDUTdRKyY3bENaLUg%3d%3d",
+     "label": "Environmental Assessment for Slow Routes"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/EMS--DAFB%20EMS%20Commitment%20Statement%20(17%20Jul%2024).pdf",
+     "label": "DAFB EMS Commitment Statement"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/2025%20Stormwater%20Management%20Program%20(SWMP)%20-%2012%20Feb%2025.pdf",
+     "label": "2025 Stormwater Management Program (SWMP) - 12 Feb 25"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/Dyess%20Stormwater%20-%20Hazardous%20Household%20Waste.pdf",
+     "label": "Dyess Stormwater - Hazardous Household Waste"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/Dyess%20Stormwater%20-%20Lawn%20Care%20and%20Garden%20Tips.pdf",
+     "label": "Dyess Stormwater - Lawn Care and Garden Tips"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/Dyess%20Stormwater%20-%20Pet%20Waste%20Management.pdf",
+     "label": "Dyess Stormwater - Pet Waste Management"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/Dyess%20Stormwater%20-%20Pollution%20Prevention%20Door%20Hanger.pdf",
+     "label": "Dyess Stormwater - Pollution Prevention Door Hanger"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/Dyess%20Stormwater%20-%20Pollution%20Prevention.pdf",
+     "label": "Dyess Stormwater - Pollution Prevention"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/Dyess%20Stormwater%20-%20Water%20Conservation.pdf",
+     "label": "Dyess Stormwater - Water Conservation"
+    },
+    {
+     "href": "https://www.dyess.af.mil/Portals/145/Docs/Environment/Dyess%20AFB%20Spill%20Response%20Checklist.pdf",
+     "label": "Dyess AFB Spill Response Checklist"
+    }
+   ]
+  },
+  "edwards": {
+   "code": "EDW",
+   "name": "Edwards AFB",
+   "pageUrl": null,
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "eielson": {
+   "code": "EIL",
+   "name": "Eielson AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Eielson-AFB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Eielson-AFB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:00Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/72-HR%20Flight%20Schedule.pdf?ver=gyjGfOqo1n974ioYwfZiyw%3d%3d",
+     "label": null,
+     "fileName": "72-HR Flight Schedule.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/24%20HR%20Roll%20Call.pdf?ver=YGOmodKx8R6k6BRSuswcfw%3d%3d",
+     "label": null,
+     "fileName": "24 HR Roll Call.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/documents/AFD-140926-014.pdf",
+     "label": "AMC Form 140, Space-A Travel Request"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/Eielson%20AFB%20AMC%20GRAM.pdf?ver=temMK6-vL5A-SlEim905yg%3d%3d",
+     "label": "AMC Gram Passenger Travel Information"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/MILCONNECT%20(DOD%20numbers%20for%20dependents).pdf?ver=zf_yQhmP8A_DoOYGGZ6DiQ%3d%3d",
+     "label": "***CLICK HERE FOR THE UPDATED MILCONNECT GUIDE TO RETRIEVE DOD ID NUMBER***"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/72-HR%20Flight%20Schedule.pdf?ver=gyjGfOqo1n974ioYwfZiyw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/24%20HR%20Roll%20Call.pdf?ver=YGOmodKx8R6k6BRSuswcfw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/Advice%20to%20Passengers.pdf?ver=xP2cZzLSFZ4Y1Z98OoeFlA%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "fairchild": {
+   "code": "SKA",
+   "name": "Fairchild AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Fairchild-AFB-Air-Transportation-Function/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Fairchild-AFB-Air-Transportation-Function/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:03Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Fairchild%20AFB%20Pax%20Terminal/Fairchild%2072HR.pdf?ver=52Yhu6VF0WK2dumGEbEfSw%3d%3d",
+     "label": null,
+     "fileName": "Fairchild 72HR.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Fairchild%20AFB%20Pax%20Terminal/Fairchild%207D.pdf?ver=8_k9_M0NX8yVA5VcKEQetg%3d%3d",
+     "label": null,
+     "fileName": "Fairchild 7D.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Fairchild%20AFB%20Pax%20Terminal/AMC%20GRAM%20Fairchild_03_2025.pdf?ver=bCLS4OywgKdhEXUf2h39BA%3d%3d",
+     "label": "AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Fairchild%20AFB%20Pax%20Terminal/Fairchild%2072HR.pdf?ver=52Yhu6VF0WK2dumGEbEfSw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Fairchild%20AFB%20Pax%20Terminal/Fairchild%207D.pdf?ver=8_k9_M0NX8yVA5VcKEQetg%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "incirlik": {
+   "code": "ADA",
+   "name": "Incirlik AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Incirlik-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Incirlik-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:05Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/Incirlik%20AB%2072-Hour%20Scheduled%20Flight%20Report%2018%20Dec%202026.pdf?ver=KifVY868uXj8Qqi62CPS_A%3d%3d",
+     "label": null,
+     "fileName": "Incirlik AB 72-Hour Scheduled Flight Report 18 Dec 2026.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/Incirlik%20AB%2024-Hour%20SpaceA-R%20Roll%20Call%20Report%2018%20DEC%202026.pdf?ver=EeFYAlRToy0VAbDfG0Rirw%3d%3d",
+     "label": null,
+     "fileName": "Incirlik AB 24-Hour SpaceA-R Roll Call Report 18 DEC 2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.incirlik.af.mil/Portals/4/39%20ABW%20Visitor%20Policy_10%20Sep%202024.pdf?ver=RfmMoghqURrPYvW5AsaaRw%3d%3d",
+     "label": "39th Air Base Wing Visitor Policy"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/Incirlik%20AB%20%20AMC%20GRAM%20Current%2026%20OCT%202026.pdf?ver=HEOZ4NpbRY1NDuqR2saPQA%3d%3d",
+     "label": "Incirlik AB / AMC GRAM"
+    },
+    {
+     "href": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/451513p.PDF?ver=-R6kbj044kllkAFOJAK2kw%3d%3d",
+     "label": "4515.13"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/Non-Command%20Sponsored%20Visitor%20Travel%20and%20Category%20V%20Space-A%20Travel%20Letter%20Template.pdf?ver=NSKuHIMyB-E%3d",
+     "label": "Non-Command Sponsorship Letter"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/Incirlik%20AB%2072-Hour%20Scheduled%20Flight%20Report%2018%20Dec%202026.pdf?ver=KifVY868uXj8Qqi62CPS_A%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/Incirlik%20AB%2024-Hour%20SpaceA-R%20Roll%20Call%20Report%2018%20DEC%202026.pdf?ver=EeFYAlRToy0VAbDfG0Rirw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/ADVICE%20TO%20PASSENGERS.pdf?ver=9prORta5CVeke1jnJ8O7Xw%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "elmendorf": {
+   "code": "EDF",
+   "name": "JB Elmendorf-Richardson",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Joint-Base-Elmendorf-Richardson-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Joint-Base-Elmendorf-Richardson-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:08Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/72-HR%20Flight%20Schedule.pdf?ver=wFM_cox4XCwlDiTg9E-3Kw%3d%3d",
+     "label": null,
+     "fileName": "72-HR Flight Schedule.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/24-HR%20Roll%20Call.pdf?ver=CB_t4xf9qS_6k5qU0BJAfg%3d%3d",
+     "label": null,
+     "fileName": "24-HR Roll Call.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/72-HR%20Flight%20Schedule.pdf?ver=wFM_cox4XCwlDiTg9E-3Kw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/24-HR%20Roll%20Call.pdf?ver=CB_t4xf9qS_6k5qU0BJAfg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/EDF%20AMC%20GRAM%20(5%20JUL%202026).pdf?ver=eJ1y2R_L0JJGT-MFfu4Z5g%3d%3d",
+     "label": "AMC Gram Passenger Travel Information"
+    }
+   ]
+  },
+  "mcchord": {
+   "code": "TCM",
+   "name": "JB Lewis-McChord",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-Lewis-McChord-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-Lewis-McChord-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:10Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf?ver=Zyhd1PtSpw0nYsuxUQAoTg%3d%3d",
+     "label": null,
+     "fileName": "TCM72hr.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM_RollCall.pdf?ver=LaR5M87WnYkLjYaDDfKcfQ%3d%3d",
+     "label": null,
+     "fileName": "TCM_RollCall.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM_AMCGram.pdf?ver=uca_c0kHWPS1D-CYT7hMFQ%3d%3d",
+     "label": "TCM AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf?ver=Zyhd1PtSpw0nYsuxUQAoTg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM_RollCall.pdf?ver=LaR5M87WnYkLjYaDDfKcfQ%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "charleston": {
+   "code": "CHS",
+   "name": "JB Lindsey Graham",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-Lindsey-Graham-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-Lindsey-Graham-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:13Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lindsey%20Graham%20Passenger%20Terminal/72%20HR%2017%20DEC%20-%2019%20DEC%2026.pdf?ver=nZQQy7t_S6StNAUDgqmCFg%3d%3d",
+     "label": null,
+     "fileName": "72 HR 17 DEC - 19 DEC 26.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lindsey%20Graham%20Passenger%20Terminal/Roll%20Call%20Report%2017%20DEC.pdf?ver=UU-yaJOgFTthA4gSpHbgjg%3d%3d",
+     "label": null,
+     "fileName": "Roll Call Report 17 DEC.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lindsey%20Graham%20Passenger%20Terminal/72%20HR%2017%20DEC%20-%2019%20DEC%2026.pdf?ver=nZQQy7t_S6StNAUDgqmCFg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lindsey%20Graham%20Passenger%20Terminal/Roll%20Call%20Report%2017%20DEC.pdf?ver=UU-yaJOgFTthA4gSpHbgjg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Charleston%20Passenger%20Terminal/ICE.pdf?ver=wbEFkweCLd2iPfF0nwhXkg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lindsey%20Graham%20Passenger%20Terminal/AMC%20GRAM%20PASSENGER%20TRAVEL%20INFORMATION%20CAO%2029SEP.pdf?ver=k9ykFgu29O8a1DMJ7hVCvA%3d%3d",
+     "label": "AMC GRAM"
+    }
+   ]
+  },
+  "mcguire": {
+   "code": "WRI",
+   "name": "JB McGuire-Dix-Lakehurst",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-MDL-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-MDL-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:15Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20McGuire-Dix-Lakehurst%20Passenger%20Terminal/MCGUIRE_72HRS_SLIDES_10DECEMBER2026_0300L.pdf?ver=5ZwiMCoEmP2tAjVi00Xkog%3d%3d",
+     "label": null,
+     "fileName": "MCGUIRE_72HRS_SLIDES_10DECEMBER2026_0300L.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20McGuire-Dix-Lakehurst%20Passenger%20Terminal/MCGUIRE_7DAYS_SLIDES_10DECEMBER26_0300L.pdf?ver=859xbAAvSJ1Ka6yK5CeY7A%3d%3d",
+     "label": null,
+     "fileName": "MCGUIRE_7DAYS_SLIDES_10DECEMBER26_0300L.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20McGuire-Dix-Lakehurst%20Passenger%20Terminal/2025%20AMC%20Gram%20v2.pdf?ver=E-cObjvZlwFOq_ZjL42RGw%3d%3d",
+     "label": "AMC Gram Passenger Travel Information"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20McGuire-Dix-Lakehurst%20Passenger%20Terminal/MCGUIRE_72HRS_SLIDES_10DECEMBER2026_0300L.pdf?ver=5ZwiMCoEmP2tAjVi00Xkog%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20McGuire-Dix-Lakehurst%20Passenger%20Terminal/MCGUIRE_7DAYS_SLIDES_10DECEMBER26_0300L.pdf?ver=859xbAAvSJ1Ka6yK5CeY7A%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "hickam": {
+   "code": "HIK",
+   "name": "JB Pearl Harbor-Hickam",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Joint-Base-Pearl-Harbor-Hickam-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Joint-Base-Pearl-Harbor-Hickam-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:18Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%2072HR_17DEC2026.pdf?ver=5LvX85NI3Iga1n4oh2ASzA%3d%3d",
+     "label": null,
+     "fileName": "HICKAM_ 72HR_17DEC2026.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%20ROLLCALL_16DEC2026.pdf?ver=MT5dmZgIQtKL_HVziZjYgQ%3d%3d",
+     "label": null,
+     "fileName": "HICKAM_ ROLLCALL_16DEC2026.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_MONTHLY%20PATRIOT%20EXPRESS%20DEC%202026.pdf?ver=fOZ-b7PRam0tU0nLMpmvJA%3d%3d",
+     "label": null,
+     "fileName": "HICKAM_MONTHLY PATRIOT EXPRESS DEC 2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM%20AMC%20Gram%20(July%202026)%20no%20base%20map.pdf?ver=Bzvy6YS6DSLOg36aZUoaQQ%3d%3d",
+     "label": "AMC GRAM"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%2072HR_17DEC2026.pdf?ver=5LvX85NI3Iga1n4oh2ASzA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%20ROLLCALL_16DEC2026.pdf?ver=MT5dmZgIQtKL_HVziZjYgQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_MONTHLY%20PATRIOT%20EXPRESS%20DEC%202026.pdf?ver=fOZ-b7PRam0tU0nLMpmvJA%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "lackland": {
+   "code": "SKF",
+   "name": "JB San Antonio-Lackland",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [
+    "https://www.jbsa.mil/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:20Z",
+   "links": {},
+   "pdfLinksOnPage": []
+  },
+  "andrews": {
+   "code": "ADW",
+   "name": "Joint Base Andrews",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-Andrews-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Joint-Base-Andrews-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:23Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Andrews%20Passenger%20Terminal/JBANDREWS_72HOUR_17DEC2026.pdf?ver=8dC12mExEnhm55ASPFAujg%3d%3d",
+     "label": null,
+     "fileName": "JBANDREWS_72HOUR_17DEC2026.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Andrews%20Passenger%20Terminal/JBANDREWS_ROLLCALL_17DEC2026.pdf?ver=qx15QnN0czNgJkPnTnEelQ%3d%3d",
+     "label": null,
+     "fileName": "JBANDREWS_ROLLCALL_17DEC2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Andrews%20Passenger%20Terminal/JBANDREWS_72HOUR_17DEC2026.pdf?ver=8dC12mExEnhm55ASPFAujg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Andrews%20Passenger%20Terminal/JBANDREWS_ROLLCALL_17DEC2026.pdf?ver=qx15QnN0czNgJkPnTnEelQ%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "kadena": {
+   "code": "DNA",
+   "name": "Kadena AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Kadena-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Kadena-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:25Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena_72HOUR_17DEC2026_2031L.pdf?ver=3Jj68blM-dlcHrG6KPe9Tg%3d%3d",
+     "label": null,
+     "fileName": "Kadena_72HOUR_17DEC2026_2031L.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena_RollCall_17DEC2026.pdf?ver=RWx8xIyG2jdBYqdSPUyFkA%3d%3d",
+     "label": null,
+     "fileName": "Kadena_RollCall_17DEC2026.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena_30DAY_DEC2026.pdf?ver=wq0esFc4EW-MsuVkBgZa6A%3d%3d",
+     "label": null,
+     "fileName": "Kadena_30DAY_DEC2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/AMC%20Pet%20Travel%20Pamphlet%2005%20May%202026.pdf?ver=9zPCZ-p0lLSciYuyNfVKWw%3d%3d",
+     "label": "AMC Pet brochure"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena_72HOUR_17DEC2026_2031L.pdf?ver=3Jj68blM-dlcHrG6KPe9Tg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena_RollCall_17DEC2026.pdf?ver=RWx8xIyG2jdBYqdSPUyFkA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena_30DAY_DEC2026.pdf?ver=wq0esFc4EW-MsuVkBgZa6A%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Advice%20to%20Passengers%20(Final).pdf?ver=iTk_0iMmRRCXiaRarEaW8w%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena%20AMC%20Gram.pdf?ver=GkEMbCtKPSR8MATN8ClRvw%3d%3d",
+     "label": "Kadena AMC Gram (3 Jul 2025)"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Smooth%20Move%20-%20Passenger%20Terminal.pdf?ver=TXfGGle4tisbsOlIbvvh4w%3d%3d",
+     "label": "Smooth Move Slides"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Mapp%20Ebola%20Attestion%20Form.pdf?ver=5IqI-Dou9Yq7U-8pWisCrw%3d%3d",
+     "label": "Ebola Attestation Form"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/EML%20Forms/EML%20Template%20Form.pdf?ver=ANv7a8QGQNR_YYSDK7lL6w%3d%3d",
+     "label": "EML - Template"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/EML%20Forms/EML%20Blank%20Form.pdf?ver=WZUz_fO4_STtjm_UQcDV9Q%3d%3d",
+     "label": "EML - Blank"
+    }
+   ]
+  },
+  "lajes": {
+   "code": "TER",
+   "name": "Lajes Field",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Lajes-Field-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Lajes-Field-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:28Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Lajes%20Field%20AB%20Passenger%20Terminal/Lajes_72HR_14%20Dec%20%202026.pdf?ver=JBkh4gF1zwTWYHve0As62g%3d%3d",
+     "label": null,
+     "fileName": "Lajes_72HR_14 Dec  2026.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Lajes%20Field%20AB%20Passenger%20Terminal/AMC%20Travel%20Webpage%20-%207%20Day%20Space-A%20Roll%20Call%20Report.pdf?ver=dtLtV9_4CjT3Y2qTsPKVHA%3d%3d",
+     "label": null,
+     "fileName": "AMC Travel Webpage - 7 Day Space-A Roll Call Report.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Lajes%20Field%20AB%20Passenger%20Terminal/AMC%20Travel%20Webpage%20-%2030%20Day%20schedule.pdf?ver=iG5qCihMyY2mogREz9jSSQ%3d%3d",
+     "label": null,
+     "fileName": "AMC Travel Webpage - 30 Day schedule.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/451513p.PDF?ver=-R6kbj044kllkAFOJAK2kw%3d%3d",
+     "label": "4515.13"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/AMC%20Tvl%20Pg%20Docs/Memos/22-A4T02%20OUSD%20(AS)%20Lifts%20All%20Restrictions%20on%20Space-A%20Travel%20Associated%20with%20COVID%2019.pdf?ver=Veu1GfbGHKf7ofBxy3q_TQ%3d%3d",
+     "label": "memorandum"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Lajes%20Field%20AB%20Passenger%20Terminal/Lajes_72HR_14%20Dec%20%202026.pdf?ver=JBkh4gF1zwTWYHve0As62g%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Lajes%20Field%20AB%20Passenger%20Terminal/AMC%20Travel%20Webpage%20-%2030%20Day%20schedule.pdf?ver=iG5qCihMyY2mogREz9jSSQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Lajes%20Field%20AB%20Passenger%20Terminal/AMC%20Travel%20Webpage%20-%207%20Day%20Space-A%20Roll%20Call%20Report.pdf?ver=dtLtV9_4CjT3Y2qTsPKVHA%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "little_rock": {
+   "code": "LRF",
+   "name": "Little Rock AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Little-Rock-AFB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Little-Rock-AFB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:30Z",
+   "links": {},
+   "pdfLinksOnPage": []
+  },
+  "macdill": {
+   "code": "MCF",
+   "name": "MacDill AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/MacDill-AFB-Air-Transportation-Function/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/MacDill-AFB-Air-Transportation-Function/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:33Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/MacDill%20AFB%20Air%20Transportation%20Function/MACDILL_72HRDec17_2026.pdf.crdownload.pdf?ver=R0FC6uunnsQpr89vu72AHw%3d%3d",
+     "label": null,
+     "fileName": "MACDILL_72HRDec17_2026.pdf.crdownload.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/MacDill%20AFB%20Air%20Transportation%20Function/17%20Dec%20roll%20call.pdf.crdownload.pdf?ver=9X7r_5SPpLPg6LZ9oFQzhw%3d%3d",
+     "label": null,
+     "fileName": "17 Dec roll call.pdf.crdownload.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/MacDill%20AFB%20Air%20Transportation%20Function/MACDILL_72HRDec17_2026.pdf.crdownload.pdf?ver=R0FC6uunnsQpr89vu72AHw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/MacDill%20AFB%20Air%20Transportation%20Function/17%20Dec%20roll%20call.pdf.crdownload.pdf?ver=9X7r_5SPpLPg6LZ9oFQzhw%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "march": {
+   "code": "RIV",
+   "name": "March ARB",
+   "pageUrl": null,
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "iwakuni": {
+   "code": "IWK",
+   "name": "MCAS Iwakuni",
+   "pageUrl": "https://www.mcasiwakuni.marines.mil/Organizations/Station/AMC-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.mcasiwakuni.marines.mil/Organizations/Station/AMC-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:36Z",
+   "links": {
+    "72h": {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/72%20Hour%20SlidesDEC018.pdf?",
+     "label": "72-Hour Schedule",
+     "fileName": "72 Hour SlidesDEC018.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/Roll%20Call%20SlideDEC018.pdf?",
+     "label": "Roll Call",
+     "fileName": "Roll Call SlideDEC018.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/72%20Hour%20SlidesDEC018.pdf?",
+     "label": "72-Hour Schedule"
+    },
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/Roll%20Call%20SlideDEC018.pdf?",
+     "label": "Roll Call"
+    },
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/DEC-MAR_2026-2027.pdf?",
+     "label": "3 Month PE Schedule"
+    },
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/PE%20ROUTE%20AND%20NON-SOFA%20MEMBERS.pdf?",
+     "label": "Important Notes for New Patriot Express Route and Space-A"
+    },
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/Iwakuni%20Space-A%20%20Packet%20(20261016).pdf?",
+     "label": "Iwakuni Space-A Packet"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Pet%20travel/AMC%20Pet%20Travel%20Pamphlet%2005%20May%202026.pdf?ver=rQCtAX6B9nagIuAb-pMRDA%3D%3D",
+     "label": "Air Mobility Command (AMC) Pet Pamphlet"
+    },
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/Traveler_Attestation_Requirement.pdf?",
+     "label": "ATTACHMENT A FORM"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Pet%20travel/AMC%20Pet%20Travel%20Pamphlet%2005%20May%202026.pdf?ver=rQCtAX6B9nagIuAb-pMRDA%3d%3d",
+     "label": "AMC PET TRAVEL PAMPHLET"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Pet%20travel/AMC%20Pets%20-%20Risk%20Acknowledgement%20Document%20(RAD)%203%20Sep%2026.pdf?ver=RCOdf67p1A1rH08M_IKREQ%3d%3d",
+     "label": "AMC PET RISK ACKNOWLEDGEMENT DOCUMENT"
+    },
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/GUAM_Animal_Entry_Permit.pdf?",
+     "label": "GUAM ANIMAL ENTRY PERMIT"
+    },
+    {
+     "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/20260922_DOAG_Memo.pdf?",
+     "label": "GUAM DOAG MEMO"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/AMC%20Tvl%20Pg%20Docs/3.%20Service%20Animal%20Statement%20of%20Assurance%20Template.pdf?ver=6dVtv9k_-8viukfQuQWYKg%3d%3d",
+     "label": "STATEMENT OF ASSURANCE FOR SERVICE ANIMALS"
+    }
+   ]
+  },
+  "miramar": {
+   "code": "NKX",
+   "name": "MCAS Miramar",
+   "pageUrl": "https://www.miramar.marines.mil/Resources/Space-Available-Travel/",
+   "readUrls": [
+    "https://www.miramar.marines.mil/Resources/Space-Available-Travel/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:40Z",
+   "links": {},
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.miramar.marines.mil/Portals/164/Docs/MCASMiramar/AMCform140ver2013.pdf",
+     "label": "Space A Request Form"
+    },
+    {
+     "href": "https://www.miramar.marines.mil/Portals/164/Docs/MCASMiramar/PAXandHOTELS.pdf",
+     "label": "PAX Terminal map and directions"
+    }
+   ]
+  },
+  "mcconnell": {
+   "code": "IAB",
+   "name": "McConnell AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/McConnell-AFB-Air-Transportation-Function/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/McConnell-AFB-Air-Transportation-Function/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:43Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/McConnell%20AFB%20Passenger%20Terminal/McConnell_72HR-15Dec2026.pdf?ver=W3wAFnnen8o7ISeiij704w%3d%3d",
+     "label": null,
+     "fileName": "McConnell_72HR-15Dec2026.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/McConnell%20AFB%20Passenger%20Terminal/McConnell_ROLLCALL-15Dec2026.pdf?ver=lGs1wvdrZh0wv90RiAG70A%3d%3d",
+     "label": null,
+     "fileName": "McConnell_ROLLCALL-15Dec2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/McConnell%20AFB%20Passenger%20Terminal/MAFB%20Pax%20GRAM.pdf?ver=IBkxEU7mT0lNcIC3IW_-Ng%3d%3d",
+     "label": "McConnell AFB AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/McConnell%20AFB%20Passenger%20Terminal/McConnell_72HR-15Dec2026.pdf?ver=W3wAFnnen8o7ISeiij704w%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/McConnell%20AFB%20Passenger%20Terminal/McConnell_ROLLCALL-15Dec2026.pdf?ver=lGs1wvdrZh0wv90RiAG70A%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "misawa": {
+   "code": "MSJ",
+   "name": "Misawa AB",
+   "pageUrl": "https://www.misawa.af.mil/About-Us/Misawa-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.misawa.af.mil/About-Us/Misawa-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:45Z",
+   "links": {
+    "72h": {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/72%20HOURS%20SCHEDULE%2017%20DEC%202026%20(update%201).pdf?ver=N1VRlgjI7ctpRJ7LbTBmnQ%3d%3d",
+     "label": null,
+     "fileName": "72 HOURS SCHEDULE 17 DEC 2026 (update 1).pdf"
+    },
+    "rollcall": {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/24-HOUR%20SPACE-A%20ROLL-CALL%20REPORT%2017%20DEC%202026.pdf?ver=wMpi-GN2j0wRutqR8fl2oA%3d%3d",
+     "label": null,
+     "fileName": "24-HOUR SPACE-A ROLL-CALL REPORT 17 DEC 2026.pdf"
+    },
+    "30d": {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/30-Day%20Schedule%20DEC%202026.pdf?ver=RFbEz0zrrcyaZ2rZHMr7ag%3d%3d",
+     "label": null,
+     "fileName": "30-Day Schedule DEC 2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/Contact_Us/35th%20Fighter%20Wing%20Phone%20Directory%20(1%20Oct%202026).pdf?ver=kMkelggNHOWMEwasWzCo9g%3d%3d",
+     "label": "Base Directory"
+    },
+    {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/72%20HOURS%20SCHEDULE%2017%20DEC%202026%20(update%201).pdf?ver=N1VRlgjI7ctpRJ7LbTBmnQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/30-Day%20Schedule%20DEC%202026.pdf?ver=RFbEz0zrrcyaZ2rZHMr7ag%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/24-HOUR%20SPACE-A%20ROLL-CALL%20REPORT%2017%20DEC%202026.pdf?ver=wMpi-GN2j0wRutqR8fl2oA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/General%20Information.pdf?ver=nBLZ6RJ1ISoB--0TYK-H1g%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "fort_worth": {
+   "code": "NFW",
+   "name": "NAS Fort Worth JRB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "jacksonville": {
+   "code": "NIP",
+   "name": "NAS Jacksonville / Mayport",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/NAS-Jacksonville-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/NAS-Jacksonville-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:48Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/72%20hr%20sch/72HRSCH121726.pdf?ver=pOtO7fWsXuTYDvaqdHP9rA%3d%3d",
+     "label": null,
+     "fileName": "72HRSCH121726.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/SPACE%20A%20ROLL%20CALL/ROLLCALL121726.pdf?ver=AScbwqThcMyFUaAjiUvpCA%3d%3d",
+     "label": null,
+     "fileName": "ROLLCALL121726.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/30%20day%20schedule/30DAYSCH121726.pdf?ver=oab8EW4lsmwuXRCqM_07vQ%3d%3d",
+     "label": null,
+     "fileName": "30DAYSCH121726.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/72%20hr%20sch/72HRSCH121726.pdf?ver=pOtO7fWsXuTYDvaqdHP9rA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/SPACE%20A%20ROLL%20CALL/ROLLCALL121726.pdf?ver=AScbwqThcMyFUaAjiUvpCA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/30%20day%20schedule/30DAYSCH121726.pdf?ver=oab8EW4lsmwuXRCqM_07vQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/ADVICE%20PASSENGER/advice.pdf?ver=Mwe1Omyeu2h3a0m66BCi-Q%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "lemoore": {
+   "code": "NLC",
+   "name": "NAS Lemoore",
+   "pageUrl": null,
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "nasni": {
+   "code": "NZY",
+   "name": "NAS North Island",
+   "pageUrl": "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/Operations-and-Management/Air-Operations/Space-A-Flights/",
+   "readUrls": [
+    "https://cnrsw.cnic.navy.mil/Installations/NAVBASE-Coronado/Operations-and-Management/Air-Operations/Space-A-Flights/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:51Z",
+   "links": {},
+   "pdfLinksOnPage": []
+  },
+  "oceana": {
+   "code": "NTU",
+   "name": "NAS Oceana",
+   "pageUrl": null,
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "rota": {
+   "code": "RTA",
+   "name": "NAS Rota",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Navsta-Rota-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Navsta-Rota-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:54Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NS%20Rota%20Pax%20Term/afpims/AFPIMS%20Rota%2072%20HRS%2017%20DEC%202026%20TURNO%202.pdf?ver=HsuRV6U-c1yPpjjfEXGOJg%3d%3d",
+     "label": null,
+     "fileName": "AFPIMS Rota 72 HRS 17 DEC 2026 TURNO 2.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NS%20Rota%20Pax%20Term/2026%20ROTA%20AMC%20GRAM%20UPDATED.pdf?ver=pu1TjzjYIcv16xJ6E5HfZw%3d%3d",
+     "label": "AMC GRAM"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NS%20Rota%20Pax%20Term/afpims/AFPIMS%20Rota%2072%20HRS%2017%20DEC%202026%20TURNO%202.pdf?ver=HsuRV6U-c1yPpjjfEXGOJg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NS%20Rota%20Pax%20Term/afpims/HISTORICAL%2016%20DEC.pdf?ver=0WCQC2yyqgbCOPeC5QDATg%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "sigonella": {
+   "code": "NSY",
+   "name": "NAS Sigonella",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Sigonella-NAS-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Sigonella-NAS-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:56Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Sigonella%20NAS%20Passenger%20Terminal/SIZ%20_72HR_18_DEC.pdf?ver=FNpDQC6ZTOD_VCrOZO6tcg%3d%3d",
+     "label": null,
+     "fileName": "SIZ _72HR_18_DEC.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Sigonella%20NAS%20Passenger%20Terminal/Roll-Call%20%2017%20DEC.pdf?ver=g0SLRU2TU8Pr6-SwHr9s_w%3d%3d",
+     "label": null,
+     "fileName": "Roll-Call  17 DEC.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Sigonella%20NAS%20Passenger%20Terminal/AMC%20GRAMS%20SIZ%20(%20June%202026%20).pdf?ver=cLckULuQ2eHigayack3F3w%3d%3d",
+     "label": "Sigonella AMC GRAMS"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Sigonella%20NAS%20Passenger%20Terminal/SIZ%20_72HR_18_DEC.pdf?ver=FNpDQC6ZTOD_VCrOZO6tcg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Sigonella%20NAS%20Passenger%20Terminal/Roll-Call%20%2017%20DEC.pdf?ver=g0SLRU2TU8Pr6-SwHr9s_w%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "whidbey": {
+   "code": "NUW",
+   "name": "NAS Whidbey Island",
+   "pageUrl": "https://cnrnw.cnic.navy.mil/Installations/NAS-Whidbey-Island/Operations-and-Management/Operations/Space-A-Flights/",
+   "readUrls": [
+    "https://cnrnw.cnic.navy.mil/Installations/NAS-Whidbey-Island/Operations-and-Management/Operations/Space-A-Flights/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:53:59Z",
+   "links": {},
+   "pdfLinksOnPage": []
+  },
+  "gtmo": {
+   "code": "NBW",
+   "name": "NS Guantanamo Bay",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/SOUTHCOM-Terminals/Naval-Station-Guantanamo-Bay-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/SOUTHCOM-Terminals/Naval-Station-Guantanamo-Bay-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:02Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/72-HR_GTMO_17DEC2026.pdf?ver=Me6yleKcA59ANLuqJ62OAg%3d%3d",
+     "label": null,
+     "fileName": "72-HR_GTMO_17DEC2026.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/GTMO_ROLLCALL_17DEC2026.pdf?ver=mS-iWAH-wPhi6PtPccpDgg%3d%3d",
+     "label": null,
+     "fileName": "GTMO_ROLLCALL_17DEC2026.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/GTMO_30%20DAY_DEC2026.pdf?ver=0f6ObY_uhuL0klThhuhzqA%3d%3d",
+     "label": null,
+     "fileName": "GTMO_30 DAY_DEC2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/72-HR_GTMO_17DEC2026.pdf?ver=Me6yleKcA59ANLuqJ62OAg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/GTMO_30%20DAY_DEC2026.pdf?ver=0f6ObY_uhuL0klThhuhzqA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/GTMO_ROLLCALL_17DEC2026.pdf?ver=mS-iWAH-wPhi6PtPccpDgg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/Advice_to_pax_GTMO_15DEC2026.pdf?ver=_WEC-wqP0FCUe7Kq0QrsMw%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "norfolk": {
+   "code": "NGU",
+   "name": "NS Norfolk",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/NS-Norfolk-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/NS-Norfolk-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:04Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/72%20Hour%20Flight%20Schedule.pdf?ver=HaYvppZR__HWRWFfgmqQRQ%3d%3d",
+     "label": null,
+     "fileName": "72 Hour Flight Schedule.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/24-Hour%20Space-A%20Roll%20Call%20Report_.pdf?ver=C1KGqKUsjDEc9-poqakadA%3d%3d",
+     "label": null,
+     "fileName": "24-Hour Space-A Roll Call Report_.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/DECEMBER%202026_JANUARY%202027%20PE%20SCHEDULES.pdf?ver=nDqsgwiUEVCAhFmpENTVKA%3d%3d",
+     "label": null,
+     "fileName": "DECEMBER 2026_JANUARY 2027 PE SCHEDULES.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/72%20Hour%20Flight%20Schedule.pdf?ver=HaYvppZR__HWRWFfgmqQRQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/24-Hour%20Space-A%20Roll%20Call%20Report_.pdf?ver=C1KGqKUsjDEc9-poqakadA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/DECEMBER%202026_JANUARY%202027%20PE%20SCHEDULES.pdf?ver=nDqsgwiUEVCAhFmpENTVKA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/AMC%20Patriot%20Express%20(PE)%20Brochure%20APRIL%202026.pdf?ver=YQi1VhuShutI2ehsv-gASQ%3d%3d",
+     "label": "AMC Patriot Express (PE) Brochure APRIL 2026"
+    },
+    {
+     "href": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/451513p.PDF?ver=-R6kbj044kllkAFOJAK2kw%3d%3d",
+     "label": "4515.13"
+    }
+   ]
+  },
+  "bahrain": {
+   "code": "BAH",
+   "name": "NSA Bahrain",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/NSA-Bahrain-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/NSA-Bahrain-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:07Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Bahrain_72HRS_28FEB26.pdf?ver=SS8W7vTHq9BgL9Q4-co1kA%3d%3d",
+     "label": null,
+     "fileName": "Bahrain_72HRS_28FEB26.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Bahrain_ROLLCALL_27FEB26.pdf?ver=MmsPzSyoLyQ4eJkC-yUotw%3d%3d",
+     "label": null,
+     "fileName": "Bahrain_ROLLCALL_27FEB26.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Bahrain_30DAY_01MAR26.pdf.pdf?ver=n5OZWRM4FKM8k_wvfZ63mQ%3d%3d",
+     "label": null,
+     "fileName": "Bahrain_30DAY_01MAR26.pdf.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Baggage%20Allowance.pdf?ver=i9tMOXGCTmJIdeSKrvm59A%3d%3d",
+     "label": "Baggage"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/AMC%20GRAM%20MAR%202026.pdf?ver=A18EjtQuVITqhSMba6H6uA%3d%3d",
+     "label": "Bahrain AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/ARRIVALS%20PATRIOT%20EXPRESS.pdf?ver=0pz1E04DJlap71z_JDvYhA%3d%3d",
+     "label": "Click here for information on Arrival into Bahrain."
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/DOD%20INSTRUCTION4515.13AIRTRANSPORTATIONELIGIBILITY.pdf?ver=R5cMKGTfJGHwaq5vXsGvlA%3d%3d",
+     "label": ","
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/PET%20-%20UPDATED.pdf?ver=BTMrJMP24hjlQ-r-M1L5eg%3d%3d",
+     "label": "Click here"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/WELCOME%20TO%20THE%20KINGDOM%20OF%20BAHRAIN%20(PET%20PAMPHLET).pdf?ver=JZCGUFTc4SAjmOvmmbWeNg%3d%3d",
+     "label": "Click here for more information on Arrival of Pets into Bahrain."
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Bahrain_72HRS_28FEB26.pdf?ver=SS8W7vTHq9BgL9Q4-co1kA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Bahrain_30DAY_01MAR26.pdf.pdf?ver=n5OZWRM4FKM8k_wvfZ63mQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Bahrain_ROLLCALL_27FEB26.pdf?ver=MmsPzSyoLyQ4eJkC-yUotw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/EARLY%20BIRD%20CHECK%20IN.pdf?ver=jCS6FI0MtvdD0XGvEvFGAg%3d%3d",
+     "label": "Click here"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Travel%20Documentaion.pdf?ver=y25nz8OEk_fVDYSKvazepA%3d%3d",
+     "label": "Click here"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/US%20CUSTOMS%20AND%20BORDER%20CLEARANCE-%20UPDATED.pdf?ver=NEl876vzbDW8DNXn__MS_w%3d%3d",
+     "label": "Click here"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/APACS.pdf?ver=conUx90uiSkKUh3AEUdgkg%3d%3d",
+     "label": "Click here for more information on Aircraft and Personnel Automated Clearance System (APACS)"
+    }
+   ]
+  },
+  "naples": {
+   "code": "NAP",
+   "name": "NSA Naples",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/NSA-Naples-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/NSA-Naples-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:09Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/Naples_72HR_17DEC26%20PM.pdf?ver=92s1J9-i2X3Rg6l_-jOmwA%3d%3d",
+     "label": null,
+     "fileName": "Naples_72HR_17DEC26 PM.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/ROLL%20CALL%2017%20DEC%202026.pdf?ver=uIRcDVQ_58V_-3ULjlvBuQ%3d%3d",
+     "label": null,
+     "fileName": "ROLL CALL 17 DEC 2026.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/Naples_30DAY_01NOV25.pdf?ver=aBTsud4NUyeNLxj8lvm82w%3d%3d",
+     "label": null,
+     "fileName": "Naples_30DAY_01NOV25.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/AMC%20GRAM%2004FEB26.pdf?ver=NY0yln7J2t9ulCooKcdYkg%3d%3d",
+     "label": "NAPLES AMC GRAM"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/Naples_72HR_17DEC26%20PM.pdf?ver=92s1J9-i2X3Rg6l_-jOmwA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/ROLL%20CALL%2017%20DEC%202026.pdf?ver=uIRcDVQ_58V_-3ULjlvBuQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/Naples_30DAY_01NOV25.pdf?ver=aBTsud4NUyeNLxj8lvm82w%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "souda": {
+   "code": "ETH",
+   "name": "NSA Souda Bay",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/NSA-Souda-Bay-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/NSA-Souda-Bay-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:12Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/Souda%20Bay_72HR_18DEC26.pdf?ver=X0ZuZzJQYmf2RrQ1plXPkA%3d%3d",
+     "label": null,
+     "fileName": "Souda Bay_72HR_18DEC26.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/Souda%20Bay_ROLLCALL_17DEC26.pdf?ver=RoF9JlysBym2xKVcMM0VmQ%3d%3d",
+     "label": null,
+     "fileName": "Souda Bay_ROLLCALL_17DEC26.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/Souda%20Bay_30DAYPE_2026.pdf?ver=LOGVYVId7NjpjNdZgVbtHg%3d%3d",
+     "label": null,
+     "fileName": "Souda Bay_30DAYPE_2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/NSA%20Souda%20Bay%20AMC%20Gram%2012%20August%202026.pdf?ver=YYZTiYwtWOZMIMwG2D7ugQ%3d%3d",
+     "label": "AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/Souda%20Bay_72HR_18DEC26.pdf?ver=X0ZuZzJQYmf2RrQ1plXPkA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/Souda%20Bay_30DAYPE_2026.pdf?ver=LOGVYVId7NjpjNdZgVbtHg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/Souda%20Bay_ROLLCALL_17DEC26.pdf?ver=RoF9JlysBym2xKVcMM0VmQ%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "diego_garcia": {
+   "code": "NKW",
+   "name": "NSF Diego Garcia",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Diego-Garcia-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Diego-Garcia-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:14Z",
+   "links": {
+    "72h": {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/DiegoGarcia_72HRS_17%20DEC%202026.pdf?ver=5oiqOL33AdOS1mir0XPt7A%3d%3d",
+     "label": null,
+     "fileName": "DiegoGarcia_72HRS_17 DEC 2026.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/DiegoGarcia_ROLLCALL_24%20HRS.pdf?ver=Fj3TdM-TzkKBJoiu-I5UUA%3d%3d",
+     "label": null,
+     "fileName": "DiegoGarcia_ROLLCALL_24 HRS.pdf"
+    },
+    "30d": {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/DiegoGarcia_30DayPE_DEC2026.pdf?ver=jzGdd99P3Bhu1TeuXyyYBA%3d%3d",
+     "label": null,
+     "fileName": "DiegoGarcia_30DayPE_DEC2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/AMC%20GRAM%20DIEGO%20GARCIA%20-%20FEB%202026.pdf?ver=uWZQ83sGO9xtvYBj7grd9g%3d%3d",
+     "label": "Diego Garcia AMC Gram"
+    },
+    {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/DiegoGarcia_72HRS_17%20DEC%202026.pdf?ver=5oiqOL33AdOS1mir0XPt7A%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/DiegoGarcia_ROLLCALL_24%20HRS.pdf?ver=Fj3TdM-TzkKBJoiu-I5UUA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/DiegoGarcia_30DayPE_DEC2026.pdf?ver=jzGdd99P3Bhu1TeuXyyYBA%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "offutt": {
+   "code": "OFF",
+   "name": "Offutt AFB",
+   "pageUrl": "https://www.offutt.af.mil/Units/55th-Wing/55th-Mission-Support-Group/Offutt-AFB-Air-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.offutt.af.mil/Units/55th-Wing/55th-Mission-Support-Group/Offutt-AFB-Air-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:17Z",
+   "links": {},
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Resources/2025-26_OffuttPhoneDirectory.pdf",
+     "label": "2025-2026 Phone Directory"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/55th%20Wing/PA/2024%20Economic%20Impact%20Report%20Final.pdf",
+     "label": "2024 Economic Impact Statement"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Resources/Environmental/EMS%20Tri-fold%202024v2.pdf?ver=KmXIzZbAzyMZCoCMQK7Duw%3d%3d&timestamp=1719348624502",
+     "label": "Environmental Management System"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Resources/Offutt_VirtualCHPS.pdf",
+     "label": "Civilian Health Promotion Services"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/EAP%20for%20supervisors%20WM%20SM.pdf",
+     "label": "EAP For Supervisors"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Magellan_Federal_Overview_Flyer_09222022_high.pdf",
+     "label": "EAP Overview"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/EAP_Core_Services_Poster_09222022_high.pdf",
+     "label": "EAP Benefits"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Magellan%20Federal%20Member%20Brochure%209.9.22.pdf",
+     "label": "EAP For You"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Financial_Wellness_Flyer_09222022_high.pdf",
+     "label": "Financial Services"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Legal_Services_Flyer_09222022_high.pdf",
+     "label": "Legal Services"
+    },
+    {
+     "href": "https://www.offutt.af.mil/Portals/97/Resources/2025-26_OffuttPhoneDirectory.pdf?ver=rWwnEJqJnoYia9t7CXFgLg%3d%3d",
+     "label": "directory"
+    }
+   ]
+  },
+  "osan": {
+   "code": "OSN",
+   "name": "Osan AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Osan-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Osan-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:20Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/72%20Hour%20Forecast%2017%20Dec%202026%201536.pdf?ver=mSTQY-Vw4J4GieILaMfNQA%3d%3d",
+     "label": null,
+     "fileName": "72 Hour Forecast 17 Dec 2026 1536.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/Space-A%20Roll-Call%2017%20Dec%202026%201729.pdf?ver=cfsrP2nhuTqu550Z2w8USw%3d%3d",
+     "label": null,
+     "fileName": "Space-A Roll-Call 17 Dec 2026 1729.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/30%20day%20schedule%2017%20Dec%202026%200919.pdf?ver=Ble82kbQnnaZu06yI0t-2g%3d%3d",
+     "label": null,
+     "fileName": "30 day schedule 17 Dec 2026 0919.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/AMC%20Gram%20OSAN%20AB%20(03DEC25).pdf?ver=zogoIuhPvlGRecrIGSyPhQ%3d%3d",
+     "label": "Osan AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/30%20day%20schedule%2017%20Dec%202026%200919.pdf?ver=Ble82kbQnnaZu06yI0t-2g%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/72%20Hour%20Forecast%2017%20Dec%202026%201536.pdf?ver=mSTQY-Vw4J4GieILaMfNQA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/Space-A%20Roll-Call%2017%20Dec%202026%201729.pdf?ver=cfsrP2nhuTqu550Z2w8USw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/Advice%20to%20Passengers.pdf?ver=_Ouq5H451u9iO3sQsA8wEg%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "paya_lebar": {
+   "code": "QPG",
+   "name": "Paya Lebar AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Paya-Lebar-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Paya-Lebar-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:22Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Paya%20Lebar%20AB%20Passenger%20Terminal/Paya%20Lebar_72HR.pdf?ver=qV5mUw8hpvvm0TzF7Hj1tA%3d%3d",
+     "label": null,
+     "fileName": "Paya Lebar_72HR.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Paya%20Lebar%20AB%20Passenger%20Terminal/PAYA%20LEBAR%20AB%20SINGAPORE%20-%20AMC%20GRAM_2023%20(003)%20(1).pdf?ver=ctwI3JH6WDCTCSFV_aImXg%3d%3d",
+     "label": "Paya Lebar AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Paya%20Lebar%20AB%20Passenger%20Terminal/Paya%20Lebar_72HR.pdf?ver=qV5mUw8hpvvm0TzF7Hj1tA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Paya%20Lebar%20AB%20Passenger%20Terminal/Paya%20Lebar_PE_Nov-Dev25.pdf?ver=XEAUrhipARtKgOiYgyx_5w%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "pease": {
+   "code": "PSM",
+   "name": "Pease ANGB",
+   "pageUrl": "https://www.157arw.ang.af.mil/About-Us/Fact-Sheets/Display/Article/446597/space-a-travel/",
+   "readUrls": [
+    "https://www.157arw.ang.af.mil/About-Us/Fact-Sheets/Display/Article/446597/space-a-travel/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:25Z",
+   "links": {},
+   "pdfLinksOnPage": []
+  },
+  "peterson": {
+   "code": "COS",
+   "name": "Peterson SFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "pittsburgh": {
+   "code": "PIT",
+   "name": "Pittsburgh ARS",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "pituffik": {
+   "code": "THU",
+   "name": "Pituffik Space Base",
+   "pageUrl": null,
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "pope": {
+   "code": "POB",
+   "name": "Pope Army Airfield",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "mildenhall": {
+   "code": "MHZ",
+   "name": "RAF Mildenhall",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/RAF-Mildenhall-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/RAF-Mildenhall-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:28Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/RAF%20Mildenhall%20Passenger%20Terminal/RAF%20Mildenhall%20-%2072%20Hour%20Schedule.pdf?ver=B92I91vpkPnB6TjrKFBX_A%3d%3d",
+     "label": null,
+     "fileName": "RAF Mildenhall - 72 Hour Schedule.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/RAF%20Mildenhall%20Passenger%20Terminal/727%20AMCGRAM%20DAF%20FORM%2076%20As%20of%2010%20Sep%202025.pdf?ver=xQ_ZWotdCquRaOvFKut3OA%3d%3d",
+     "label": "RAF Mildenhall Gram (10 Sep 2025)"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/RAF%20Mildenhall%20Passenger%20Terminal/RAF%20Mildenhall%20-%2072%20Hour%20Schedule.pdf?ver=B92I91vpkPnB6TjrKFBX_A%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/RAF%20Mildenhall%20Passenger%20Terminal/Weekly%20Roll%20Call%20Report.pdf?ver=5RlqJPOf9GZnwUMebxOPjA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/RAF%20Mildenhall%20Passenger%20Terminal/Weekly%20Roll%20Call%20Report.pdf?ver=KeRfI0AmBYaUtnLwwhyOxw%3d%3d",
+     "label": null
+    }
+   ],
+   "notes": [
+    "rollcall: 2 candidate files, newest not decidable, left out"
+   ]
+  },
+  "ramstein": {
+   "code": "RMS",
+   "name": "Ramstein AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Ramstein-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Ramstein-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:30Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/72%20Hr%20-%20Ramstein%20AFPIMS%20USE%20THIS%20ONE%20(1).pdf?ver=MQc3yo5RNY5Xg4XpM3k3pg%3d%3d",
+     "label": null,
+     "fileName": "72 Hr - Ramstein AFPIMS USE THIS ONE (1).pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/24-Hour%20Space-A%20Roll-Call%20Report.pdf?ver=iu7B4SjOOqQhK9KGBs0-_g%3d%3d",
+     "label": null,
+     "fileName": "24-Hour Space-A Roll-Call Report.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/AFPIMS%20-%2030-Day%20PE.pdf?ver=cBhzerDBGaXZg_hUtmi4ow%3d%3d",
+     "label": null,
+     "fileName": "AFPIMS - 30-Day PE.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/AMC%20Patriot%20Express%20(PE)%20Gram%20(Spring%202025).pdf?ver=CAKAzF13BZ7oazvdCwbhyA%3d%3d",
+     "label": "AMC PE Gram"
+    },
+    {
+     "href": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/451513p.PDF?ver=-R6kbj044kllkAFOJAK2kw%3d%3d",
+     "label": "4515.13"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/5.%20CAT%20V%20Unaccompanied%20Letter.pdf?ver=yPaX_9bSeGUHuGIn2VwyEw%3d%3d",
+     "label": "click here"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/72%20Hr%20-%20Ramstein%20AFPIMS%20USE%20THIS%20ONE%20(1).pdf?ver=MQc3yo5RNY5Xg4XpM3k3pg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/AFPIMS%20-%2030-Day%20PE.pdf?ver=cBhzerDBGaXZg_hUtmi4ow%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/24-Hour%20Space-A%20Roll-Call%20Report.pdf?ver=iu7B4SjOOqQhK9KGBs0-_g%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/Advice_to_PAX.pdf?ver=OJHwtZPT599W4t5fa9uBfA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/2.%20AMC%20GRAM%20PASSENGER%20TRAVEL%20INORMATION%20(JUL%202025).pdf?ver=2lB858hKDc4i3uNND0FLRQ%3d%3d",
+     "label": "RMS AMC Gram"
+    }
+   ]
+  },
+  "scott": {
+   "code": "BLV",
+   "name": "Scott AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "seatac": {
+   "code": "SEA",
+   "name": "Seattle-Tacoma Gateway",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Seattle-Tacoma-International-Gateway/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Seattle-Tacoma-International-Gateway/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:33Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA_72hr.pdf?ver=ZQ0P5pKvczal_UOFkw0mUw%3d%3d",
+     "label": null,
+     "fileName": "SEA_72hr.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA_RollCall.pdf?ver=lIlhBqUuAH8nH_x23GxbzQ%3d%3d",
+     "label": null,
+     "fileName": "SEA_RollCall.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA30day.pdf?ver=Xw1gZUInnWPQtQmfJ7uk0g%3d%3d",
+     "label": null,
+     "fileName": "SEA30day.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/Guam%20Combined%20Pet%20Documents%2014%20Oct%202026.pdf?ver=H4jquPkOSS-7rKMrr3XqzA%3d%3d",
+     "label": "Guam Pet Travel information"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/Combined%20Japan%20Documents%20May%202024.pdf?ver=M4fZAXfQtxflnZjd_H6mXw%3d%3d",
+     "label": "Japan Pet Travel Information"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/Travel%20with%20pets%20to%20Korea%2026%20OCT%202023.pdf?ver=5UdIcDJuF84IuzavlGtnoA%3d%3d",
+     "label": "Korea Pet Travel Information"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/AMC%20Gram%20Seattle.pdf?ver=B1z8RFvXCjnVj_hKyL8n6A%3d%3d",
+     "label": "SeaTac AMC Gram"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA_faq.pdf?ver=fSIE_Pych6LA9IaxzzR8Fw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA_72hr.pdf?ver=ZQ0P5pKvczal_UOFkw0mUw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA_RollCall.pdf?ver=lIlhBqUuAH8nH_x23GxbzQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA30day.pdf?ver=Xw1gZUInnWPQtQmfJ7uk0g%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/Passport%20120-day%20Grace%20Period.pdf?ver=ErkNNukqDYAr8De2PbGqbw%3d%3d",
+     "label": "Click to read message dated 23 Sep 2025"
+    }
+   ]
+  },
+  "soto_cano": {
+   "code": "XPL",
+   "name": "Soto Cano AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "spangdahlem": {
+   "code": "SPM",
+   "name": "Spangdahlem AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Spangdahlem-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/EUCOM-Terminals/Spangdahlem-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:35Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Spangdahlem%20AB%20Passenger%20Terminal/72-Hour_Flight_Schedule%20AFPIMS%20(1).pdf?ver=6qxpbEJbzFa3qArMRYdxYw%3d%3d",
+     "label": null,
+     "fileName": "72-Hour_Flight_Schedule AFPIMS (1).pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Spangdahlem%20AB%20Passenger%20Terminal/24-Space-A%20Roll-Call%20Report%207%20DAY.pdf?ver=NAST_ZF4uIH4t54MEo_Csw%3d%3d",
+     "label": null,
+     "fileName": "24-Space-A Roll-Call Report 7 DAY.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Spangdahlem%20AB%20Passenger%20Terminal/72-Hour_Flight_Schedule%20AFPIMS%20(1).pdf?ver=6qxpbEJbzFa3qArMRYdxYw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Spangdahlem%20AB%20Passenger%20Terminal/24-Space-A%20Roll-Call%20Report%207%20DAY.pdf?ver=NAST_ZF4uIH4t54MEo_Csw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Spangdahlem%20AB%20Passenger%20Terminal/26-008P%20Revised%20Dog%20Health%20Screening%20Requirements%20Due%20to%20New%20World%20Screwworm%20(NWS)%20Outbreak_.pdf?ver=ztIPHLseilM4Tq0-idx8yA%3d%3d",
+     "label": null
+    }
+   ]
+  },
+  "stewart": {
+   "code": "SWF",
+   "name": "Stewart ANGB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "travis": {
+   "code": "SUU",
+   "name": "Travis AFB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Travis-AFB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/CONUS-Terminals/Travis-AFB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:38Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_17DEC26.pdf?ver=mczjmB4pShv0T2XIAFCz2g%3d%3d",
+     "label": null,
+     "fileName": "TRAVIS_72HRS_17DEC26.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_ROLLCALL_16DEC26.pdf?ver=Kfws7Lx2_qS77arhXSOiZA%3d%3d",
+     "label": null,
+     "fileName": "TRAVIS_ROLLCALL_16DEC26.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_30DAY_01DEC2026.pdf?ver=nTMb6gTRt7czcSGKxRAKxw%3d%3d",
+     "label": null,
+     "fileName": "TRAVIS_30DAY_01DEC2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_17DEC26.pdf?ver=mczjmB4pShv0T2XIAFCz2g%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_30DAY_01DEC2026.pdf?ver=nTMb6gTRt7czcSGKxRAKxw%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_ROLLCALL_16DEC26.pdf?ver=Kfws7Lx2_qS77arhXSOiZA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/LONG%20TERM%20STORAGE%20(parking).pdf?ver=M-Kp04vbsHxvxZVQYJQsLQ%3d%3d",
+     "label": "Long-term Parking"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/MILCONNECT%20(DOD%20numbers%20for%20dependents).pdf?ver=djzgHXK3HXyrxyXbg8qH8g%3d%3d",
+     "label": "***CLICK HERE FOR THE UPDATED MILCONNECT GUIDE TO RETRIEVE DOD ID NUMBER***"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20AFB%20Passenger%20Terminal/Head%20Tax.pdf?ver=G3E0OehPVBqHMWeOHdrlzw%3d%3d",
+     "label": "here"
+    }
+   ]
+  },
+  "westover": {
+   "code": "CEF",
+   "name": "Westover ARB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/AMC-Passenger-Terminals/",
+   "readUrls": [],
+   "status": "no_official_page",
+   "httpStatus": null,
+   "checkedAt": null,
+   "links": {}
+  },
+  "wright_patt": {
+   "code": "FFO",
+   "name": "Wright-Patterson AFB",
+   "pageUrl": "https://www.wpafb.af.mil/Welcome/Fact-Sheets/Display/Article/3836516/88-abw-space-available-travel/",
+   "readUrls": [
+    "https://www.wpafb.af.mil/Welcome/Fact-Sheets/Display/Article/3836516/88-abw-space-available-travel/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:40Z",
+   "links": {},
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.wpafb.af.mil/Portals/60/Quick%20Phone%20Reference%20Guide.pdf?ver=KlKjBzqBLLRAsGTo6qIzJg%3d%3d",
+     "label": "Phone Directory"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/documents/AFD-140926-014.pdf",
+     "label": "AMC Form 140"
+    }
+   ]
+  },
+  "yokota": {
+   "code": "OKO",
+   "name": "Yokota AB",
+   "pageUrl": "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Yokota-AB-Passenger-Terminal/",
+   "readUrls": [
+    "https://www.amc.af.mil/AMC-Travel-Site/Terminals/PACOM-Terminals/Yokota-AB-Passenger-Terminal/"
+   ],
+   "httpStatus": "200",
+   "status": "ok",
+   "checkedAt": "2026-12-17T20:54:43Z",
+   "links": {
+    "72h": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/New%2072%20Hour%20Flight.pdf?ver=qEZoMPKP-dk-E7liHvKgQQ%3d%3d",
+     "label": null,
+     "fileName": "New 72 Hour Flight.pdf"
+    },
+    "rollcall": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/Roll%20Call.pdf?ver=sZZhTy4wgNQW6tLw_IrIyA%3d%3d",
+     "label": null,
+     "fileName": "Roll Call.pdf"
+    },
+    "30d": {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/Monthly%20Schedule%202026.pdf?ver=QNDeVIHKhwMkDXPvyclrBg%3d%3d",
+     "label": null,
+     "fileName": "Monthly Schedule 2026.pdf"
+    }
+   },
+   "pdfLinksOnPage": [
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/Yokota%20AMC%20Gram%20(CAO%2019%20NOV%202026).pdf?ver=UQM12Bt-Qs91U6-VzM6-LA%3d%3d",
+     "label": "Yokota AMC GRAM"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/GOJ%20Stamp%20Information.pdf?ver=I63UxMJ5YzF-k8HPyHaWug%3d%3d",
+     "label": "Government of Japan Stamp Information (GOJ)"
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/New%2072%20Hour%20Flight.pdf?ver=qEZoMPKP-dk-E7liHvKgQQ%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/Monthly%20Schedule%202026.pdf?ver=QNDeVIHKhwMkDXPvyclrBg%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/Roll%20Call.pdf?ver=sZZhTy4wgNQW6tLw_IrIyA%3d%3d",
+     "label": null
+    },
+    {
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/Advice%20To%20Passengers.pdf?ver=WrD0nU2spnTtDiPyA_PgTA%3d%3d",
+     "label": null
+    }
+   ]
+  }
+ }
+}

@@ -1,9 +1,9 @@
 {
  "schema": "hangar204-official-links/v1",
- "generatedAt": "2026-12-17T23:02:55Z",
- "startedAt": "2026-12-17T23:00:46Z",
+ "generatedAt": "2026-12-18T01:03:47Z",
+ "startedAt": "2026-12-18T01:01:41Z",
  "source": "Official terminal pages linked from Hangar 204 terminal cards (amcUrl, webUrl). Only links actually read from those pages.",
- "terminalListFrom": "saved terminals.json",
+ "terminalListFrom": "live /terminals",
  "counts": {
   "terminals": 62,
   "pagesFetched": 48,
@@ -28,7 +28,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:00:46Z",
+   "checkedAt": "2026-12-18T01:01:41Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Central%20Command%20Terminals/8%20EAMS%20Terminal/AFPIMS%20CURRENT%20-%2072%20hours.pdf?ver=Xd4NNUq3K-9RanJCS6TXUQ%3d%3d",
@@ -64,7 +64,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:00:49Z",
+   "checkedAt": "2026-12-18T01:01:44Z",
    "links": {},
    "pdfLinksOnPage": [
     {
@@ -82,7 +82,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:00:51Z",
+   "checkedAt": "2026-12-18T01:01:46Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Andersen%20AFB%20Passenger%20Terminal/72%20hr%20AFPIMS%20SLIDES%20DAILY%20UPDATE.pdf?ver=k76QBNhJuz2zpuMCksejkA%3d%3d",
@@ -143,7 +143,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:00:54Z",
+   "checkedAt": "2026-12-18T01:01:49Z",
    "links": {
     "rollcall": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Aviano%20AB%20Passenger%20Terminal/(1)%2024-HR%20Space%20A%20Roll%20Call%20Report%2014%20Dec%202026.pdf?ver=Q9uwyorwlls-cp-grKCDjg%3d%3d",
@@ -179,7 +179,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:00:56Z",
+   "checkedAt": "2026-12-18T01:01:51Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/BWI%20Passenger%20Terminal/BWI_72HR_17-19DEC26.pdf?ver=LmUSiMUDX_lSQ3L-mkHb7w%3d%3d",
@@ -257,7 +257,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:00:59Z",
+   "checkedAt": "2026-12-18T01:01:54Z",
    "links": {},
    "pdfLinksOnPage": [
     {
@@ -285,10 +285,10 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:02Z",
+   "checkedAt": "2026-12-18T01:01:56Z",
    "links": {
     "72h": {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/72%20Hour%20Flight%20Schedule.pdf?ver=9dxf0MTkH8mU9ztPPegK1w%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/72%20Hour%20Flight%20Schedule.pdf?ver=6WMcrv4d22AxbT36qnWCDg%3d%3d",
      "label": null,
      "fileName": "72 Hour Flight Schedule.pdf"
     },
@@ -304,7 +304,7 @@
      "label": "AMC Gram Passenger Travel Information"
     },
     {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/72%20Hour%20Flight%20Schedule.pdf?ver=9dxf0MTkH8mU9ztPPegK1w%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Dover%20AFB%20Pax%20Terminal/72%20Hour%20Flight%20Schedule.pdf?ver=6WMcrv4d22AxbT36qnWCDg%3d%3d",
      "label": null
     },
     {
@@ -322,7 +322,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:04Z",
+   "checkedAt": "2026-12-18T01:02:00Z",
    "links": {},
    "pdfLinksOnPage": [
     {
@@ -430,7 +430,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:07Z",
+   "checkedAt": "2026-12-18T01:02:02Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Eielson%20AFB%20Pax%20Term/72-HR%20Flight%20Schedule.pdf?ver=gyjGfOqo1n974ioYwfZiyw%3d%3d",
@@ -479,7 +479,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:09Z",
+   "checkedAt": "2026-12-18T01:02:05Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Fairchild%20AFB%20Pax%20Terminal/Fairchild%2072HR.pdf?ver=52Yhu6VF0WK2dumGEbEfSw%3d%3d",
@@ -516,7 +516,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:12Z",
+   "checkedAt": "2026-12-18T01:02:07Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Incirlik%20AB%20Pax%20Term/Incirlik%20AB%2072-Hour%20Scheduled%20Flight%20Report%2018%20Dec%202026.pdf?ver=KifVY868uXj8Qqi62CPS_A%3d%3d",
@@ -569,26 +569,26 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:15Z",
+   "checkedAt": "2026-12-18T01:02:10Z",
    "links": {
     "72h": {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/72-HR%20Flight%20Schedule.pdf?ver=wFM_cox4XCwlDiTg9E-3Kw%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/72-HR%20Flight%20Schedule.pdf?ver=-tHloTZsai48DQtBEKM7FQ%3d%3d",
      "label": null,
      "fileName": "72-HR Flight Schedule.pdf"
     },
     "rollcall": {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/24-HR%20Roll%20Call.pdf?ver=CB_t4xf9qS_6k5qU0BJAfg%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/24-HR%20Roll%20Call.pdf?ver=kaBYfbvXSp1Y-EWbEHfniQ%3d%3d",
      "label": null,
      "fileName": "24-HR Roll Call.pdf"
     }
    },
    "pdfLinksOnPage": [
     {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/72-HR%20Flight%20Schedule.pdf?ver=wFM_cox4XCwlDiTg9E-3Kw%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/72-HR%20Flight%20Schedule.pdf?ver=-tHloTZsai48DQtBEKM7FQ%3d%3d",
      "label": null
     },
     {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/24-HR%20Roll%20Call.pdf?ver=CB_t4xf9qS_6k5qU0BJAfg%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/JOINT%20BASE%20ELMENDORF-RICHARDSON%20Passenger%20TERMINAL/24-HR%20Roll%20Call.pdf?ver=kaBYfbvXSp1Y-EWbEHfniQ%3d%3d",
      "label": null
     },
     {
@@ -606,7 +606,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:17Z",
+   "checkedAt": "2026-12-18T01:02:12Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf?ver=Zyhd1PtSpw0nYsuxUQAoTg%3d%3d",
@@ -643,7 +643,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:20Z",
+   "checkedAt": "2026-12-18T01:02:15Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lindsey%20Graham%20Passenger%20Terminal/72%20HR%2017%20DEC%20-%2019%20DEC%2026.pdf?ver=nZQQy7t_S6StNAUDgqmCFg%3d%3d",
@@ -684,7 +684,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:22Z",
+   "checkedAt": "2026-12-18T01:02:17Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20McGuire-Dix-Lakehurst%20Passenger%20Terminal/MCGUIRE_72HRS_SLIDES_10DECEMBER2026_0300L.pdf?ver=5ZwiMCoEmP2tAjVi00Xkog%3d%3d",
@@ -721,10 +721,10 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:25Z",
+   "checkedAt": "2026-12-18T01:02:20Z",
    "links": {
     "72h": {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%2072HR_17DEC2026.pdf?ver=CAAaiyUv3GSY9C4NyfSWvw%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%2072HR_17DEC2026.pdf?ver=7laM1st9ENB0JOTvoFMY7A%3d%3d",
      "label": null,
      "fileName": "HICKAM_ 72HR_17DEC2026.pdf"
     },
@@ -745,7 +745,7 @@
      "label": "AMC GRAM"
     },
     {
-     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%2072HR_17DEC2026.pdf?ver=CAAaiyUv3GSY9C4NyfSWvw%3d%3d",
+     "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Joint%20Base%20Pearl%20Harbor-Hickam%20PASSENGER%20TERMINAL/HICKAM_%2072HR_17DEC2026.pdf?ver=7laM1st9ENB0JOTvoFMY7A%3d%3d",
      "label": null
     },
     {
@@ -767,7 +767,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:28Z",
+   "checkedAt": "2026-12-18T01:02:23Z",
    "links": {},
    "pdfLinksOnPage": []
   },
@@ -780,7 +780,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:31Z",
+   "checkedAt": "2026-12-18T01:02:25Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Andrews%20Passenger%20Terminal/JBANDREWS_72HOUR_17DEC2026.pdf?ver=8dC12mExEnhm55ASPFAujg%3d%3d",
@@ -813,7 +813,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:33Z",
+   "checkedAt": "2026-12-18T01:02:28Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Kadena%20AB%20Passenger%20Terminal/Kadena_72HOUR_18DEC2026_0645L.pdf?ver=r7HNXcvDT3KFRZMdHpjfBw%3d%3d",
@@ -883,7 +883,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:36Z",
+   "checkedAt": "2026-12-18T01:02:30Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Lajes%20Field%20AB%20Passenger%20Terminal/Lajes_72HR_14%20Dec%20%202026.pdf?ver=JBkh4gF1zwTWYHve0As62g%3d%3d",
@@ -933,7 +933,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:38Z",
+   "checkedAt": "2026-12-18T01:02:33Z",
    "links": {},
    "pdfLinksOnPage": []
   },
@@ -946,7 +946,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:41Z",
+   "checkedAt": "2026-12-18T01:02:35Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/MacDill%20AFB%20Air%20Transportation%20Function/MACDILL_72HRDec17_2026.pdf.crdownload.pdf?ver=R0FC6uunnsQpr89vu72AHw%3d%3d",
@@ -989,7 +989,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:44Z",
+   "checkedAt": "2026-12-18T01:02:38Z",
    "links": {
     "72h": {
      "href": "https://www.mcasiwakuni.marines.mil/Portals/112/Docs/AMC/72%20Hour%20SlidesDEC018.pdf?",
@@ -1062,7 +1062,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:47Z",
+   "checkedAt": "2026-12-18T01:02:41Z",
    "links": {},
    "pdfLinksOnPage": [
     {
@@ -1084,7 +1084,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:49Z",
+   "checkedAt": "2026-12-18T01:02:44Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/McConnell%20AFB%20Passenger%20Terminal/McConnell_72HR-17Dec2026.pdf?ver=gKCNHVKB55Fg2r7HPbqzFw%3d%3d",
@@ -1121,17 +1121,17 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:52Z",
+   "checkedAt": "2026-12-18T01:02:47Z",
    "links": {
     "72h": {
-     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/72%20HOURS%20SCHEDULE%2017%20DEC%202026%20(update%201).pdf?ver=N1VRlgjI7ctpRJ7LbTBmnQ%3d%3d",
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/72%20HOURS%20SCHEDULE%2018%20DEC%202026%20.pdf?ver=19dxvqtMSsgNaWyY6pXcCQ%3d%3d",
      "label": null,
-     "fileName": "72 HOURS SCHEDULE 17 DEC 2026 (update 1).pdf"
+     "fileName": "72 HOURS SCHEDULE 18 DEC 2026 .pdf"
     },
     "rollcall": {
-     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/24-HOUR%20SPACE-A%20ROLL-CALL%20REPORT%2017%20DEC%202026.pdf?ver=wMpi-GN2j0wRutqR8fl2oA%3d%3d",
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/24-HOUR%20SPACE-A%20ROLL-CALL%20REPORT%2018%20DEC%202026.pdf?ver=gcoUAGSnbnQGU507NJrGVg%3d%3d",
      "label": null,
-     "fileName": "24-HOUR SPACE-A ROLL-CALL REPORT 17 DEC 2026.pdf"
+     "fileName": "24-HOUR SPACE-A ROLL-CALL REPORT 18 DEC 2026.pdf"
     },
     "30d": {
      "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/30-Day%20Schedule%20DEC%202026.pdf?ver=RFbEz0zrrcyaZ2rZHMr7ag%3d%3d",
@@ -1145,7 +1145,7 @@
      "label": "Base Directory"
     },
     {
-     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/72%20HOURS%20SCHEDULE%2017%20DEC%202026%20(update%201).pdf?ver=N1VRlgjI7ctpRJ7LbTBmnQ%3d%3d",
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/72%20HOURS%20SCHEDULE%2018%20DEC%202026%20.pdf?ver=19dxvqtMSsgNaWyY6pXcCQ%3d%3d",
      "label": null
     },
     {
@@ -1153,7 +1153,7 @@
      "label": null
     },
     {
-     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/24-HOUR%20SPACE-A%20ROLL-CALL%20REPORT%2017%20DEC%202026.pdf?ver=wMpi-GN2j0wRutqR8fl2oA%3d%3d",
+     "href": "https://www.misawa.af.mil/Portals/41/documents/About_Us/AMC/24-HOUR%20SPACE-A%20ROLL-CALL%20REPORT%2018%20DEC%202026.pdf?ver=gcoUAGSnbnQGU507NJrGVg%3d%3d",
      "label": null
     },
     {
@@ -1181,7 +1181,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:01:55Z",
+   "checkedAt": "2026-12-18T01:02:49Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NAS%20Jacksonville%20Passenger%20Terminal/72%20hr%20sch/72HRSCH121726.pdf?ver=pOtO7fWsXuTYDvaqdHP9rA%3d%3d",
@@ -1237,7 +1237,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:00Z",
+   "checkedAt": "2026-12-18T01:02:52Z",
    "links": {},
    "pdfLinksOnPage": []
   },
@@ -1260,7 +1260,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:03Z",
+   "checkedAt": "2026-12-18T01:02:54Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NS%20Rota%20Pax%20Term/afpims/AFPIMS%20Rota%2072%20HRS%2017%20DEC%202026%20TURNO%202.pdf?ver=HsuRV6U-c1yPpjjfEXGOJg%3d%3d",
@@ -1292,7 +1292,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:05Z",
+   "checkedAt": "2026-12-18T01:02:57Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Sigonella%20NAS%20Passenger%20Terminal/SIZ%20_72HR_18_DEC.pdf?ver=FNpDQC6ZTOD_VCrOZO6tcg%3d%3d",
@@ -1329,7 +1329,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:08Z",
+   "checkedAt": "2026-12-18T01:02:59Z",
    "links": {},
    "pdfLinksOnPage": []
   },
@@ -1342,7 +1342,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:11Z",
+   "checkedAt": "2026-12-18T01:03:02Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Southern%20Command%20Terminals/Naval%20Station%20Guantanamo%20Bay%20Passenger%20Terminal/72-HR_GTMO_17DEC2026.pdf?ver=Me6yleKcA59ANLuqJ62OAg%3d%3d",
@@ -1388,7 +1388,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:13Z",
+   "checkedAt": "2026-12-18T01:03:05Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/NS-Norfolk-Pax-Term/72%20Hour%20Flight%20Schedule.pdf?ver=HaYvppZR__HWRWFfgmqQRQ%3d%3d",
@@ -1438,7 +1438,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:16Z",
+   "checkedAt": "2026-12-18T01:03:07Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Bahrain%20Passenger%20Terminal/Bahrain_72HRS_28FEB26.pdf?ver=SS8W7vTHq9BgL9Q4-co1kA%3d%3d",
@@ -1520,7 +1520,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:18Z",
+   "checkedAt": "2026-12-18T01:03:10Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Naples%20Passenger%20Terminal/Naples_72HR_17DEC26%20PM.pdf?ver=92s1J9-i2X3Rg6l_-jOmwA%3d%3d",
@@ -1566,7 +1566,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:21Z",
+   "checkedAt": "2026-12-18T01:03:12Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/NSA%20Souda%20Bay%20Passenger%20Terminal/Souda%20Bay_72HR_18DEC26.pdf?ver=X0ZuZzJQYmf2RrQ1plXPkA%3d%3d",
@@ -1612,7 +1612,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:23Z",
+   "checkedAt": "2026-12-18T01:03:15Z",
    "links": {
     "72h": {
      "href": "https://amc.usaf.afpims.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/DIEGO%20GARCIA%20PASSENGER%20TERMINAL/DiegoGarcia_72HRS_17%20DEC%202026.pdf?ver=5oiqOL33AdOS1mir0XPt7A%3d%3d",
@@ -1658,7 +1658,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:26Z",
+   "checkedAt": "2026-12-18T01:03:18Z",
    "links": {},
    "pdfLinksOnPage": [
     {
@@ -1716,7 +1716,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:29Z",
+   "checkedAt": "2026-12-18T01:03:21Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Osan%20AB%20Passenger%20Terminal/72%20Hour%20Forecast%2017%20Dec%202026%201536.pdf?ver=mSTQY-Vw4J4GieILaMfNQA%3d%3d",
@@ -1766,7 +1766,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:32Z",
+   "checkedAt": "2026-12-18T01:03:23Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Paya%20Lebar%20AB%20Passenger%20Terminal/Paya%20Lebar_72HR.pdf?ver=qV5mUw8hpvvm0TzF7Hj1tA%3d%3d",
@@ -1798,7 +1798,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:34Z",
+   "checkedAt": "2026-12-18T01:03:26Z",
    "links": {},
    "pdfLinksOnPage": []
   },
@@ -1851,7 +1851,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:37Z",
+   "checkedAt": "2026-12-18T01:03:29Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/RAF%20Mildenhall%20Passenger%20Terminal/RAF%20Mildenhall%20-%2072%20Hour%20Schedule.pdf?ver=B92I91vpkPnB6TjrKFBX_A%3d%3d",
@@ -1890,7 +1890,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:39Z",
+   "checkedAt": "2026-12-18T01:03:31Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Ramstein%20AB%20Passenger%20Terminal/72%20Hr%20-%20Ramstein%20AFPIMS%20USE%20THIS%20ONE%20(1).pdf?ver=MQc3yo5RNY5Xg4XpM3k3pg%3d%3d",
@@ -1962,7 +1962,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:42Z",
+   "checkedAt": "2026-12-18T01:03:34Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Seattle-Tacoma%20International%20Gateway/SEA_72hr.pdf?ver=ZQ0P5pKvczal_UOFkw0mUw%3d%3d",
@@ -2038,7 +2038,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:44Z",
+   "checkedAt": "2026-12-18T01:03:36Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/European%20Command%20Terminals/Spangdahlem%20AB%20Passenger%20Terminal/72-Hour_Flight_Schedule%20AFPIMS%20(1).pdf?ver=6qxpbEJbzFa3qArMRYdxYw%3d%3d",
@@ -2085,7 +2085,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:47Z",
+   "checkedAt": "2026-12-18T01:03:39Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_17DEC26.pdf?ver=mczjmB4pShv0T2XIAFCz2g%3d%3d",
@@ -2149,7 +2149,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:49Z",
+   "checkedAt": "2026-12-18T01:03:42Z",
    "links": {},
    "pdfLinksOnPage": [
     {
@@ -2171,7 +2171,7 @@
    ],
    "httpStatus": "200",
    "status": "ok",
-   "checkedAt": "2026-12-17T23:02:52Z",
+   "checkedAt": "2026-12-18T01:03:44Z",
    "links": {
     "72h": {
      "href": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/Pacific%20Command%20Terminals/Yokota%20AB%20Passenger%20Terminal/New%2072%20Hour%20Flight.pdf?ver=db1q3CUtr-GkJiarHO-teg%3d%3d",
